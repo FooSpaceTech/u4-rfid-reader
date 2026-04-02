@@ -1,0 +1,14 @@
+{
+  "name": "u4-rfid-reader",
+  "version": "1.0.0",
+  "description": "UHF RFID Reader SDK - 基於 UHF Application Layer Communication Protocol v2.12",
+  "main": "src/rfid-sdk.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "exceljs": "^4.4.0",
+    "serialport": "^12.0.0"
+  }
+}
