@@ -1,3 +1,11 @@
 node_modules/
 *.db
 *.xlsx
+
+# macOS system files
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+# Finder folder icon file is "Icon" + CR; git strips one trailing CR, so this line ends with two real CRs. Do not normalize it.
+Icon
